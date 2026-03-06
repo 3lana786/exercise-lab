@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/exercise-lab/static/css/main.4c03bb57.css",
+    "main.js": "/exercise-lab/static/js/main.739ed47c.js",
+    "static/js/453.716317c4.chunk.js": "/exercise-lab/static/js/453.716317c4.chunk.js",
+    "index.html": "/exercise-lab/index.html",
+    "main.4c03bb57.css.map": "/exercise-lab/static/css/main.4c03bb57.css.map",
+    "main.739ed47c.js.map": "/exercise-lab/static/js/main.739ed47c.js.map",
+    "453.716317c4.chunk.js.map": "/exercise-lab/static/js/453.716317c4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4c03bb57.css",
+    "static/js/main.739ed47c.js"
+  ]
+}
